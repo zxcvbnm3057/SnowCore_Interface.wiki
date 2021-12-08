@@ -8,14 +8,14 @@
 
 |                            组件名                            |        功能        |
 | :----------------------------------------------------------: | :----------------: |
-|            [cdmanager](./components/cdmanager.md)            |     技能cd计算     |
-|        [hotkeymanager](./components/hotkeymanager.md)        |      按键监听      |
-|         [skillmanager](./components/skillmanager.md)         |        技能        |
-|         [levelmanager](./components/levelmanager.md)         |        等级        |
-|        [visibledebuff](./components/visibledebuff.md)        |      buff效果      |
-| [visibledebuffmanager](./components/visibledebuffmanager.md) | 实体上buff的管理器 |
+|            [cdmanager](./components/cdmanager)            |     技能cd计算     |
+|        [hotkeymanager](./components/hotkeymanage)        |      按键监听      |
+|         [skillmanager](./components/skillmanager)         |        技能        |
+|         [levelmanager](./components/levelmanager)         |        等级        |
+|        [visibledebuff](./components/visibledebuff)        |      buff效果      |
+| [visibledebuffmanager](./components/visibledebuffmanager) | 实体上buff的管理器 |
 
-## function
+## [function](./funcions)
 
 |       函数名        |             功能             |
 | :-----------------: | :--------------------------: |

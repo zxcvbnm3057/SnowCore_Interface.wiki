@@ -1,6 +1,6 @@
 # cdmanager(componests)
 
-主要用于与[skillmanager](./skillmanager.md)配合使用，调用`skillmanager:Learn(skillname)`习得技能时，自动在客机添加技能图标，冷却数据将自动存档。
+主要用于与[skillmanager](./skillmanager)配合使用，调用`skillmanager:Learn(skillname)`习得技能时，自动在客机添加技能图标，冷却数据将自动存档。
 
 
 

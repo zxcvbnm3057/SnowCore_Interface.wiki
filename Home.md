@@ -4,4 +4,6 @@
 
 随着版本更迭，本wiki可能会有落后，敬请谅解
 
-[wiki in Chinese](./Chinese/index.md)      [wiki in English](./English/index.md)
+[wiki in Chinese](./Chinese/index) 
+
+[wiki in English](./English/index)
